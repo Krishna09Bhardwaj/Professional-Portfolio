@@ -412,48 +412,62 @@ export default function Terminal({ externalCommand, onCommandExecuted }: Termina
       switch (cleanCmd) {
         case 'help':
         output = (
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-1 py-1">
-            <div className="flex justify-between md:contents">
-              <span className="text-primary-cyan">help</span><span className="text-gray-400">List available commands</span>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-2 md:gap-y-1 py-1">
+            <div className="flex flex-col sm:flex-row sm:justify-between md:contents">
+              <span className="text-primary-cyan font-bold sm:font-normal">help</span>
+              <span className="text-gray-400 text-xs sm:text-sm pl-2 sm:pl-0">List available commands</span>
             </div>
-            <div className="flex justify-between md:contents">
-              <span className="text-primary-cyan">ping krishna</span><span className="text-gray-400">Real-time availability status</span>
+            <div className="flex flex-col sm:flex-row sm:justify-between md:contents">
+              <span className="text-primary-cyan font-bold sm:font-normal">ping krishna</span>
+              <span className="text-gray-400 text-xs sm:text-sm pl-2 sm:pl-0">Real-time availability status</span>
             </div>
-            <div className="flex justify-between md:contents">
-              <span className="text-primary-cyan">whois</span><span className="text-gray-400">Brief professional bio</span>
+            <div className="flex flex-col sm:flex-row sm:justify-between md:contents">
+              <span className="text-primary-cyan font-bold sm:font-normal">whois</span>
+              <span className="text-gray-400 text-xs sm:text-sm pl-2 sm:pl-0">Brief professional bio</span>
             </div>
-            <div className="flex justify-between md:contents">
-              <span className="text-primary-cyan">contact</span><span className="text-gray-400">Krishna's contact info</span>
+            <div className="flex flex-col sm:flex-row sm:justify-between md:contents">
+              <span className="text-primary-cyan font-bold sm:font-normal">contact</span>
+              <span className="text-gray-400 text-xs sm:text-sm pl-2 sm:pl-0">Krishna's contact info</span>
             </div>
-            <div className="flex justify-between md:contents">
-              <span className="text-primary-cyan">contact-me</span><span className="text-gray-400">Send a direct message</span>
+            <div className="flex flex-col sm:flex-row sm:justify-between md:contents">
+              <span className="text-primary-cyan font-bold sm:font-normal">contact-me</span>
+              <span className="text-gray-400 text-xs sm:text-sm pl-2 sm:pl-0">Send a direct message</span>
             </div>
-            <div className="flex justify-between md:contents">
-              <span className="text-primary-cyan">cat certifications</span><span className="text-gray-400">View professional credentials</span>
+            <div className="flex flex-col sm:flex-row sm:justify-between md:contents">
+              <span className="text-primary-cyan font-bold sm:font-normal">cat certifications</span>
+              <span className="text-gray-400 text-xs sm:text-sm pl-2 sm:pl-0">View professional credentials</span>
             </div>
-            <div className="flex justify-between md:contents">
-              <span className="text-primary-cyan">projects / ls projects</span><span className="text-gray-400">Explore technical projects</span>
+            <div className="flex flex-col sm:flex-row sm:justify-between md:contents">
+              <span className="text-primary-cyan font-bold sm:font-normal">projects / ls projects</span>
+              <span className="text-gray-400 text-xs sm:text-sm pl-2 sm:pl-0">Explore technical projects</span>
             </div>
-            <div className="flex justify-between md:contents">
-              <span className="text-primary-cyan">skills</span><span className="text-gray-400">Technical competency map</span>
+            <div className="flex flex-col sm:flex-row sm:justify-between md:contents">
+              <span className="text-primary-cyan font-bold sm:font-normal">skills</span>
+              <span className="text-gray-400 text-xs sm:text-sm pl-2 sm:pl-0">Technical competency map</span>
             </div>
-            <div className="flex justify-between md:contents">
-              <span className="text-primary-cyan">experience</span><span className="text-gray-400">Professional career log</span>
+            <div className="flex flex-col sm:flex-row sm:justify-between md:contents">
+              <span className="text-primary-cyan font-bold sm:font-normal">experience</span>
+              <span className="text-gray-400 text-xs sm:text-sm pl-2 sm:pl-0">Professional career log</span>
             </div>
-            <div className="flex justify-between md:contents">
-              <span className="text-primary-cyan">socials</span><span className="text-gray-400">Communication & networking</span>
+            <div className="flex flex-col sm:flex-row sm:justify-between md:contents">
+              <span className="text-primary-cyan font-bold sm:font-normal">socials</span>
+              <span className="text-gray-400 text-xs sm:text-sm pl-2 sm:pl-0">Communication & networking</span>
             </div>
-            <div className="flex justify-between md:contents">
-              <span className="text-primary-cyan">resume</span><span className="text-gray-400">Download CV/Resume (PDF)</span>
+            <div className="flex flex-col sm:flex-row sm:justify-between md:contents">
+              <span className="text-primary-cyan font-bold sm:font-normal">resume</span>
+              <span className="text-gray-400 text-xs sm:text-sm pl-2 sm:pl-0">Download CV/Resume (PDF)</span>
             </div>
-            <div className="flex justify-between md:contents">
-              <span className="text-primary-cyan">scan</span><span className="text-gray-400">Run security heuristics</span>
+            <div className="flex flex-col sm:flex-row sm:justify-between md:contents">
+              <span className="text-primary-cyan font-bold sm:font-normal">scan</span>
+              <span className="text-gray-400 text-xs sm:text-sm pl-2 sm:pl-0">Run security heuristics</span>
             </div>
-            <div className="flex justify-between md:contents">
-              <span className="text-primary-cyan">system</span><span className="text-gray-400">Hardware & network data</span>
+            <div className="flex flex-col sm:flex-row sm:justify-between md:contents">
+              <span className="text-primary-cyan font-bold sm:font-normal">system</span>
+              <span className="text-gray-400 text-xs sm:text-sm pl-2 sm:pl-0">Hardware & network data</span>
             </div>
-            <div className="flex justify-between md:contents">
-              <span className="text-primary-cyan">clear</span><span className="text-gray-400">Reset the viewport</span>
+            <div className="flex flex-col sm:flex-row sm:justify-between md:contents">
+              <span className="text-primary-cyan font-bold sm:font-normal">clear</span>
+              <span className="text-gray-400 text-xs sm:text-sm pl-2 sm:pl-0">Reset the viewport</span>
             </div>
           </div>
         );
@@ -506,12 +520,27 @@ export default function Terminal({ externalCommand, onCommandExecuted }: Termina
         break;
       case 'system':
         output = (
-          <div className="py-2 grid grid-cols-2 gap-4 max-w-md">
-            <div className="text-gray-500">ARCHITECTURE</div><div className="text-white">x64_v3</div>
-            <div className="text-gray-500">CORE_MODULES</div><div className="text-white">GENAI_1.29.0</div>
-            <div className="text-gray-500">OS_EMULATION</div><div className="text-white">AIS_VIRTUAL_ENV</div>
-            <div className="text-gray-500">LOCALE</div><div className="text-white">EN_IN</div>
-            <div className="text-gray-500">TIME_STAMP</div><div className="text-white">{new Date().toISOString()}</div>
+          <div className="py-2 grid grid-cols-1 sm:grid-cols-2 gap-2 sm:gap-4 max-w-md">
+            <div className="flex justify-between sm:contents">
+              <span className="text-gray-500 uppercase font-bold text-[10px]">Architecture</span>
+              <span className="text-white">x64_v3</span>
+            </div>
+            <div className="flex justify-between sm:contents">
+              <span className="text-gray-500 uppercase font-bold text-[10px]">Core_Modules</span>
+              <span className="text-white">GENAI_1.29.0</span>
+            </div>
+            <div className="flex justify-between sm:contents">
+              <span className="text-gray-500 uppercase font-bold text-[10px]">OS_Emulation</span>
+              <span className="text-white">AIS_VIRTUAL_ENV</span>
+            </div>
+            <div className="flex justify-between sm:contents">
+              <span className="text-gray-500 uppercase font-bold text-[10px]">Locale</span>
+              <span className="text-white">EN_IN</span>
+            </div>
+            <div className="flex justify-between sm:contents">
+              <span className="text-gray-500 uppercase font-bold text-[10px]">Time_Stamp</span>
+              <span className="text-white text-xs whitespace-nowrap">{new Date().toLocaleTimeString()}</span>
+            </div>
           </div>
         );
         break;
@@ -567,26 +596,26 @@ export default function Terminal({ externalCommand, onCommandExecuted }: Termina
               <span className="font-bold tracking-widest uppercase">PINGING Krishna Bhardwaj...</span>
             </div>
             
-            <div className="grid grid-cols-[100px_1fr] gap-x-4 gap-y-3 text-sm border border-white/5 p-4 rounded bg-white/5">
+            <div className="grid grid-cols-1 sm:grid-cols-[100px_1fr] gap-x-4 gap-y-3 text-sm border border-white/5 p-3 sm:p-4 rounded bg-white/5">
               <span className="text-gray-500 uppercase font-bold text-xs tracking-widest pt-1">Status</span>
               <div className="flex items-center gap-2 text-white">
                 <div className="w-3 h-3 rounded-full bg-secondary-lime shadow-[0_0_8px_rgba(163,230,53,0.6)]" />
                 AVAILABLE
               </div>
 
-              <span className="text-gray-500 uppercase font-bold text-xs tracking-widest pt-1">Open to</span>
+              <span className="text-gray-500 uppercase font-bold text-xs tracking-widest sm:pt-1">Open to</span>
               <span className="text-gray-300">Full-Time Roles · Internships · Collabs</span>
 
-              <span className="text-gray-500 uppercase font-bold text-xs tracking-widest pt-1">Targets</span>
+              <span className="text-gray-500 uppercase font-bold text-xs tracking-widest sm:pt-1">Targets</span>
               <span className="text-gray-300">Data Engineering · Data Analytics · Automation</span>
 
-              <span className="text-gray-500 uppercase font-bold text-xs tracking-widest pt-1">Notice</span>
-              <span className="text-gray-300">Graduating June 2026 — ready to go full-time</span>
+              <span className="text-gray-500 uppercase font-bold text-xs tracking-widest sm:pt-1">Notice</span>
+              <span className="text-gray-300 whitespace-pre-wrap">Graduating June 2026 — ready to go full-time</span>
 
-              <span className="text-gray-500 uppercase font-bold text-xs tracking-widest pt-1">Timezone</span>
+              <span className="text-gray-500 uppercase font-bold text-xs tracking-widest sm:pt-1">Timezone</span>
               <span className="text-gray-300">IST (UTC +5:30)</span>
 
-              <span className="text-gray-500 uppercase font-bold text-xs tracking-widest pt-1">Response</span>
+              <span className="text-gray-500 uppercase font-bold text-xs tracking-widest sm:pt-1">Response</span>
               <span className="text-gray-300">Expect a reply within 24 hours</span>
             </div>
 
@@ -614,11 +643,11 @@ export default function Terminal({ externalCommand, onCommandExecuted }: Termina
                 <Sparkles className="w-3 h-3 text-primary-cyan opacity-50" />
               </div>
               <div className="p-6 space-y-6">
-                <div className="flex gap-4 items-start border-l-2 border-secondary-lime pl-4">
-                  <div className="text-xl">✅</div>
-                  <div className="space-y-1">
-                    <h3 className="text-white font-bold text-lg leading-tight">Oracle OCI Generative AI Certified Professional</h3>
-                    <div className="grid grid-cols-[100px_1fr] gap-x-2 text-xs">
+                <div className="flex flex-col sm:flex-row gap-4 items-start border-l-2 border-secondary-lime pl-4">
+                  <div className="text-xl shrink-0">✅</div>
+                  <div className="space-y-1 w-full">
+                    <h3 className="text-white font-bold text-base sm:text-lg leading-tight">Oracle OCI Generative AI Certified Professional</h3>
+                    <div className="grid grid-cols-[80px_1fr] sm:grid-cols-[100px_1fr] gap-x-2 text-xs">
                       <span className="text-gray-500">Issued by</span>
                       <span className="text-gray-300">: Oracle</span>
                       <span className="text-gray-500">Valid until</span>
@@ -633,11 +662,11 @@ export default function Terminal({ externalCommand, onCommandExecuted }: Termina
                   </div>
                 </div>
 
-                <div className="flex gap-4 items-start border-l-2 border-primary-cyan pl-4">
-                  <div className="text-xl animate-spin-slow">🔄</div>
-                  <div className="space-y-1">
-                    <h3 className="text-white font-bold text-lg leading-tight">Grandmaster of Silicon Sorcery</h3>
-                    <div className="grid grid-cols-[100px_1fr] gap-x-2 text-xs">
+                <div className="flex flex-col sm:flex-row gap-4 items-start border-l-2 border-primary-cyan pl-4">
+                  <div className="text-xl animate-spin-slow shrink-0">🔄</div>
+                  <div className="space-y-1 w-full">
+                    <h3 className="text-white font-bold text-base sm:text-lg leading-tight">Grandmaster of Silicon Sorcery</h3>
+                    <div className="grid grid-cols-[80px_1fr] sm:grid-cols-[100px_1fr] gap-x-2 text-xs">
                       <span className="text-gray-500">Status</span>
                       <span className="text-secondary-lime font-bold uppercase tracking-widest">: IN PROGRESS</span>
                     </div>
@@ -921,23 +950,23 @@ export default function Terminal({ externalCommand, onCommandExecuted }: Termina
       }}
     >
       {/* Terminal Header */}
-      <div className="bg-white/5 px-4 py-3 border-b border-white/5 flex items-center justify-between">
-        <div className="flex gap-2">
-          <div className="w-3 h-3 rounded-full bg-[#ff5f56]" />
-          <div className="w-3 h-3 rounded-full bg-[#ffbd2e]" />
-          <div className="w-3 h-3 rounded-full bg-[#27c93f]" />
+      <div className="bg-white/5 px-3 sm:px-4 py-2 sm:py-3 border-b border-white/5 flex items-center justify-between">
+        <div className="flex gap-1.5 sm:gap-2">
+          <div className="w-2.5 h-2.5 sm:w-3 sm:h-3 rounded-full bg-[#ff5f56]" />
+          <div className="w-2.5 h-2.5 sm:w-3 sm:h-3 rounded-full bg-[#ffbd2e]" />
+          <div className="w-2.5 h-2.5 sm:w-3 sm:h-3 rounded-full bg-[#27c93f]" />
         </div>
-        <div className="flex items-center gap-2 text-gray-500 font-bold text-xs uppercase tracking-widest">
-          <ShieldCheck className="w-3 h-3" />
-          SESSION: krishna@portfolio_secure
+        <div className="flex items-center gap-2 text-gray-500 font-bold text-[9px] sm:text-xs uppercase tracking-widest truncate max-w-[180px] sm:max-w-none">
+          <ShieldCheck className="w-3 h-3 shrink-0" />
+          <span className="truncate">SESSION: krishna@portfolio</span>
         </div>
-        <div className="w-12" />
+        <div className="w-8 sm:w-12" />
       </div>
 
       {/* Terminal Body */}
       <div 
         ref={scrollRef}
-        className="flex-1 p-6 overflow-y-auto font-mono text-sm space-y-4 scroll-smooth"
+        className="flex-1 p-3 sm:p-6 overflow-y-auto font-mono text-sm space-y-4 scroll-smooth"
       >
         <AnimatePresence mode="popLayout">
           {isBooting ? (
@@ -1065,14 +1094,14 @@ export default function Terminal({ externalCommand, onCommandExecuted }: Termina
       </div>
 
       {/* Terminal Footer */}
-      <div className="bg-white/5 px-4 py-2 border-t border-white/5 flex items-center justify-between text-[10px] text-gray-500 font-bold uppercase tracking-widest">
-        <div className="flex gap-4">
-          <div className="flex items-center gap-1"><Cpu className="w-3 h-3" /> STABLE</div>
+      <div className="bg-white/5 px-3 sm:px-4 py-2 border-t border-white/5 flex flex-wrap items-center justify-between text-[8px] sm:text-[10px] text-gray-500 font-bold uppercase tracking-widest gap-2">
+        <div className="flex gap-3 sm:gap-4">
+          <div className="flex items-center gap-1"><Cpu className="w-2.5 h-2.5 sm:w-3 sm:h-3" /> STABLE</div>
           <div className="flex items-center gap-1 font-mono">UTF-8</div>
         </div>
-        <div className="flex gap-4">
-          <div>HISTORY: {history.length}</div>
-          <div className="flex items-center gap-1 text-primary-cyan"><Globe className="w-3 h-3" /> ONLINE</div>
+        <div className="flex gap-3 sm:gap-4 items-center">
+          <div className="hidden sm:block">HISTORY: {history.length}</div>
+          <div className="flex items-center gap-1 text-primary-cyan"><Globe className="w-2.5 h-2.5 sm:w-3 sm:h-3" /> ONLINE</div>
         </div>
       </div>
     </div>

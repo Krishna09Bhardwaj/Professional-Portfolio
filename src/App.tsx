@@ -49,9 +49,9 @@ export default function App() {
     <div className="min-h-screen flex flex-col">
       {/* Navigation Header */}
       <nav className="fixed top-0 left-0 w-full z-40 glass border-b h-12">
-        <div className="max-w-[1200px] mx-auto h-full px-6 flex items-center justify-between">
+        <div className="max-w-[1200px] mx-auto h-full px-4 sm:px-6 flex items-center justify-between">
           <div className="flex items-center gap-2 font-bold text-primary-cyan tracking-tight">
-            <span className="opacity-70 italic text-sm">krishna@portfolio:</span> 
+            <span className="opacity-70 italic text-xs sm:text-sm truncate">krishna@portfolio:</span> 
             <span className="text-secondary-lime">~</span>
           </div>
 
@@ -86,7 +86,7 @@ export default function App() {
       </nav>
 
       {/* Main Content Area */}
-      <main className="flex-1 pt-24 pb-12 px-6 max-w-[1200px] mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-8">
+      <main className="flex-1 pt-20 sm:pt-24 pb-20 sm:pb-12 px-4 sm:px-6 max-w-[1200px] mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8">
         
         {/* Left Sidebar - System Navigation */}
         <aside className="lg:col-span-3 space-y-6 hidden lg:block">
@@ -150,17 +150,15 @@ export default function App() {
           <Terminal externalCommand={commandToRun} onCommandExecuted={() => setCommandToRun(null)} />
           
           {/* Recent Commits/Log Area */}
-          <div className="glass p-4 rounded-xl border border-white/5 bg-black/40">
-            <div className="flex items-center gap-2 mb-3 text-[10px] font-bold uppercase tracking-[0.2em] text-gray-500">
+          <div className="glass p-3 sm:p-4 rounded-xl border border-white/5 bg-black/40 mt-auto sm:mt-0">
+            <div className="flex items-center gap-2 mb-2 sm:mb-3 text-[9px] sm:text-[10px] font-bold uppercase tracking-[0.2em] text-gray-500">
               <Zap className="w-3 h-3" />
-              Active Integration Log
+              Integration Log
             </div>
-            <div className="font-mono text-[10px] space-y-1 text-gray-600">
-              <div>[{new Date().getFullYear()}-05-12 18:32:01] INFO: Initializing RAG pipeline...</div>
-              <div>[{new Date().getFullYear()}-05-12 18:32:02] DEBUG: ChromaDB connected successfully via vector-proxy.</div>
-              <div>[{new Date().getFullYear()}-05-12 18:32:03] WARN: Fallback triggered for primary LLM (timeout).</div>
-              <div className="text-secondary-lime opacity-80">[{new Date().getFullYear()}-05-12 18:32:04] SUCCESS: Query resolved via Gemini-Flash-3.0.</div>
-              <div>[{new Date().getFullYear()}-05-12 18:32:05] SYSTEM: Session terminal persistent node active.</div>
+            <div className="font-mono text-[8px] sm:text-[10px] space-y-1 text-gray-600">
+              <div className="truncate">[{new Date().getFullYear()}-05-12 18:32:01] INFO: Initializing pipeline...</div>
+              <div className="hidden sm:block truncate">[{new Date().getFullYear()}-05-12 18:32:02] DEBUG: Vector-proxy connected.</div>
+              <div className="truncate text-secondary-lime opacity-80">[{new Date().getFullYear()}-05-12 18:32:04] SUCCESS: Query resolved via Gemini.</div>
             </div>
           </div>
         </section>
@@ -168,9 +166,9 @@ export default function App() {
 
       {/* Social Footer Navigation */}
       <footer className="fixed bottom-0 left-0 w-full glass h-12 border-t z-40 bg-black/80">
-        <div className="max-w-[1200px] mx-auto h-full px-6 flex items-center justify-between">
-          <div className="text-[10px] font-bold uppercase tracking-widest text-gray-600">
-            © {new Date().getFullYear()} {resumeData.name.toUpperCase().replace(' ', '_')} // SYSTEM_STABLE
+        <div className="max-w-[1200px] mx-auto h-full px-4 sm:px-6 flex items-center justify-between">
+          <div className="text-[9px] sm:text-[10px] font-bold uppercase tracking-widest text-gray-600 truncate max-w-[100px] sm:max-w-none">
+            © {new Date().getFullYear()} KRISHNA // STABLE
           </div>
 
           <div className="flex items-center gap-6">
